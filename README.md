@@ -1,4 +1,4 @@
-cutefish-i3
+#cutefish-i3
 A CutefishOS-style desktop for Arch Linux + i3wm: floating windows, a blurred top bar, a zooming dock, a full-screen app launcher, an iOS-style Control Center, light/dark mode, rounded notifications and a blurred lock screen.
 Unofficial fan project, not affiliated with CutefishOS. Not yet tested on a real Arch install by the author of this bundle: scripts were only syntax-checked. Please open an issue if something breaks.
 �
